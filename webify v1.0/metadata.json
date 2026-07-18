@@ -1,0 +1,6 @@
+{
+  "name": "Webify",
+  "description": "Analyze website stacks, content management systems, and programming languages using advanced AI-powered web stack lookup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
